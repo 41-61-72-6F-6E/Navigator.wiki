@@ -1,3 +1,3 @@
 # Features
 
-* search for journey &#9746
+* search for journey &#9746;
